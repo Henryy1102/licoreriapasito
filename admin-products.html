@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin — Productos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50">
+    <nav class="bg-white border-b">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="flex justify-between h-16 items-center">
+          <a href="../index.html" class="text-2xl font-bold text-primary">Licorería Al Pasito</a>
+          <div class="space-x-4">
+            <a href="dashboard.html" class="text-secondary hover:text-primary">Dashboard</a>
+            <a href="admin-clients.html" class="text-secondary hover:text-primary">Clientes</a>
+            <a href="admin-products.html" class="text-secondary hover:text-primary">Productos</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <style>
+      :root{--primary:#E67E22;--secondary:#34495E}
+      .text-primary{color:var(--primary)} .text-secondary{color:var(--secondary)}
+    </style>
+
+    <main class="max-w-6xl mx-auto p-6">
+      <h1 class="text-3xl font-bold mb-4">Administración — Productos</h1>
+      <div class="bg-white rounded shadow p-4">
+        <table class="w-full text-left">
+          <thead>
+            <tr class="text-sm text-gray-600 border-b">
+              <th class="py-2">Nombre</th>
+              <th class="py-2">Precio</th>
+              <th class="py-2">Stock</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b">
+              <td class="py-2">Producto Ejemplo</td>
+              <td class="py-2">$12.500</td>
+              <td class="py-2">12</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </body>
+</html>

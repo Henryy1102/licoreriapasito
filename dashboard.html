@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard — Licorería Al Pasito</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50">
+    <nav class="bg-white border-b">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="flex justify-between h-16 items-center">
+          <a href="../index.html" class="text-2xl font-bold text-primary">Licorería Al Pasito</a>
+          <div class="space-x-4">
+            <a href="../static/catalog.html" class="text-secondary hover:text-primary">Catálogo</a>
+            <a href="../static/cart.html" class="text-secondary hover:text-primary">Carrito</a>
+            <a href="../index.html" class="text-secondary hover:text-primary">Login</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <style>
+      :root{--primary:#E67E22;--secondary:#34495E}
+      .text-primary{color:var(--primary)} .text-secondary{color:var(--secondary)}
+    </style>
+
+    <main class="max-w-6xl mx-auto p-6">
+      <h1 class="text-3xl font-bold mb-6">Dashboard</h1>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white p-4 rounded-lg shadow">Ventas diarias<br><span class="text-2xl font-bold">$45.000</span></div>
+        <div class="bg-white p-4 rounded-lg shadow">Productos<br><span class="text-2xl font-bold">120</span></div>
+        <div class="bg-white p-4 rounded-lg shadow">Clientes<br><span class="text-2xl font-bold">82</span></div>
+      </div>
+    </main>
+  </body>
+</html>

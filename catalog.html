@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Catálogo — Licorería Al Pasito</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50">
+    <nav class="bg-white border-b">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="flex justify-between h-16 items-center">
+          <a href="../index.html" class="text-2xl font-bold text-primary">Licorería Al Pasito</a>
+          <div class="space-x-4">
+            <a href="catalog.html" class="text-secondary hover:text-primary">Catálogo</a>
+            <a href="cart.html" class="text-secondary hover:text-primary">Carrito</a>
+            <a href="../index.html" class="text-secondary hover:text-primary">Login</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <style>
+      :root{--primary:#E67E22;--secondary:#34495E;--fondo:#FFFFFF}
+      .text-primary{color:var(--primary)} .text-secondary{color:var(--secondary)} .bg-fondo{background-color:var(--fondo)}
+    </style>
+
+    <main class="max-w-6xl mx-auto p-6">
+      <h1 class="text-3xl font-bold mb-6">Catálogo</h1>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-lg shadow p-4 border">
+          <div class="h-40 bg-gray-100 rounded mb-4 flex items-center justify-center">Imagen</div>
+          <h2 class="font-semibold text-lg">Producto Ejemplo 1</h2>
+          <p class="text-gray-500">Descripción corta del producto.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <span class="text-xl font-bold">$12.500</span>
+            <a href="/static/product-detail.html" class="text-sm text-white bg-blue-600 px-3 py-1 rounded">Ver</a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow p-4 border">
+          <div class="h-40 bg-gray-100 rounded mb-4 flex items-center justify-center">Imagen</div>
+          <h2 class="font-semibold text-lg">Producto Ejemplo 2</h2>
+          <p class="text-gray-500">Descripción corta del producto.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <span class="text-xl font-bold">$8.900</span>
+            <a href="/static/product-detail.html" class="text-sm text-white bg-blue-600 px-3 py-1 rounded">Ver</a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow p-4 border">
+          <div class="h-40 bg-gray-100 rounded mb-4 flex items-center justify-center">Imagen</div>
+          <h2 class="font-semibold text-lg">Producto Ejemplo 3</h2>
+          <p class="text-gray-500">Descripción corta del producto.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <span class="text-xl font-bold">$15.000</span>
+            <a href="/static/product-detail.html" class="text-sm text-white bg-blue-600 px-3 py-1 rounded">Ver</a>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

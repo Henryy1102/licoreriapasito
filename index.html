@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Licorería Al Pasito — Login (estático)</title>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <!-- Tailwind CDN para ver el diseño rápidamente -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root{
+        --fondo:#FFFFFF;
+        --primary:#E67E22;
+        --secondary:#34495E;
+        --accent:#F39C12;
+        --purple:#F8F9FA;
+        --card:#FFFFFF;
+        --textMain:#1A1A1A;
+        --subtext:#555555;
+      }
+      body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+      .bg-fondo{background-color:var(--fondo);} .bg-primary{background-color:var(--primary);} .text-primary{color:var(--primary);} .text-secondary{color:var(--secondary);} .text-accent{color:var(--accent);} .btn-primary{background-color:var(--primary);color:#fff}
+    </style>
+  </head>
+  <body class="bg-gray-50">
+    <main class="min-h-screen flex items-center justify-center px-4">
+      <div class="max-w-md w-full bg-white rounded-lg shadow-lg p-8 border border-gray-200">
+        <div class="relative z-10">
+          <div class="text-center mb-6">
+            <h2 class="text-3xl font-bold text-primary">Iniciar Sesión</h2>
+          </div>
+
+          <!-- Mensaje de ejemplo (oculto) -->
+          <div id="error" class="hidden bg-orange-900 border border-orange-600 text-orange-200 px-4 py-3 rounded mb-4">
+            Mensaje de error ejemplo
+          </div>
+
+          <!-- Formulario estático: no envía nada -->
+          <form onsubmit="return false;">
+            <div class="mb-4">
+              <label class="block text-gray-700 font-semibold mb-2">Email</label>
+              <input
+                type="email"
+                placeholder="correo@ejemplo.com"
+                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-200"
+              />
+            </div>
+
+            <div class="mb-6">
+              <label class="block text-gray-700 font-semibold mb-2">Contraseña</label>
+              <input
+                type="password"
+                placeholder="••••••••"
+                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-200"
+              />
+            </div>
+
+            <button type="button" onclick="window.location.href=''" class="w-full bg-primary text-white py-2 px-4 rounded-lg hover:opacity-90 transition">
+              Ingresar
+            </button>
+          </form>
+
+          <p class="text-center mt-4 text-gray-400">
+            ¿No tienes cuenta? <a href="static/register.html" class="text-orange-500 hover:underline font-semibold">Regístrate aquí</a>
+          </p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
